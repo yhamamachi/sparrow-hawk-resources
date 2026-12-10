@@ -13,3 +13,7 @@ You are free to share and adapt the artwork, including for commercial use, as lo
 | SH | SHv2 | SHv3 | SHv31 |
 |:--:|:--:|:--:|:--:|
 | <img src="SH.png" width="128"> | <img src="SHv2.png" width="128"> | <img src="SHv3.gif" width="128"> | <img src="SHv31.gif" width="128"> |
+
+## AI-generated derivatives
+
+[`ai-gen-images/`](ai-gen-images/) holds animation frames made from `SHv31.gif` by Claude Code (AI), not drawn by hand. See its README.
