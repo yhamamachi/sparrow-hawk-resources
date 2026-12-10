@@ -11,6 +11,18 @@ They are derivative works of the hand-drawn pixel art in the parent directory.
   (microphone, magnifying glass, pencil and note, open beak, music notes, question marks).
 - `idle_0.png`, `idle_1.png` are the two original frames of `SHv31.gif`, unchanged (kept so the set is complete).
 
+## Preview
+
+Animated (frame times as in the demo):
+
+| idle (original) | listen | think | write | speak |
+|:--:|:--:|:--:|:--:|:--:|
+| <img src="idle.gif" width="128"> | <img src="listen.gif" width="128"> | <img src="think.gif" width="128"> | <img src="write.gif" width="128"> | <img src="speak.gif" width="128"> |
+
+All frames:
+
+<img src="preview.png" width="640">
+
 ## Images
 
 | Files | Frames | Description | Made by |
@@ -20,6 +32,7 @@ They are derivative works of the hand-drawn pixel art in the parent directory.
 | `think_N.png` | 4 | magnifying glass over the eye, question marks | Claude Code |
 | `write_N.png` | 4 | writes on a small note with a pencil | Claude Code |
 | `speak_N.png` | 6 | talking (beak opens and closes), music notes | Claude Code (edit of the original frames) |
+| `<state>.gif` | - | animated preview of each state, 4x | Claude Code |
 | `preview.png` | - | all frames, 4x, one row per state | Claude Code |
 
 All are 64x64 RGBA PNG, meant to be shown at 4x with nearest-neighbor scaling.

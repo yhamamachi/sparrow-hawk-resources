@@ -266,4 +266,9 @@ if __name__ == "__main__":
             b = f.resize((64 * S, 64 * S), Image.NEAREST)
             sheet.paste(b, (c * 64 * S, r * 64 * S), b)
     sheet.save(os.path.join(SP, "preview.png"))
+    ms = {"idle": 400, "listen": 220, "think": 260, "write": 240, "speak": 140}   # frame times as in the demo
+    for name, frames in st.items():                                              # animated previews <state>.gif (4x)
+        big = [f.resize((64 * S, 64 * S), Image.NEAREST) for f in frames]
+        big[0].save(os.path.join(SP, f"{name}.gif"), save_all=True, append_images=big[1:], duration=ms[name], loop=0,
+                    disposal=2, transparency=0)
     print({k: len(v) for k, v in st.items()})
