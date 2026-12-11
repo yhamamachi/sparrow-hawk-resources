@@ -1,5 +1,8 @@
 # sparrow-hawk-resources
 
+> [!NOTE]
+> This is a personal project, not an official Sparrow Hawk project. Content here reflects my own work and views, not those of any company or community I belong to.
+
 ## License
 
 - Unless noted otherwise, files in this repository are licensed under the [MIT License](LICENSE).
